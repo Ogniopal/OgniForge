@@ -2,7 +2,7 @@
 
 Chcete si zahrát v češtině? V LingoForge najdete dostupné překlady na jednom místě. Launcher vám pomůže najít nainstalovanou hru, vybrat odpovídající češtinu a později ji aktualizovat.
 
-**[Stáhnout launcher pro Windows](https://github.com/Ogniopal/LingoForge/releases/download/lf-e61d238489b64e0c849bff46e4a88c39/LingoForge-User-Setup.exe)** · [Přehled vydání](https://github.com/Ogniopal/LingoForge/releases)
+**[Stáhnout launcher pro Windows](https://github.com/Ogniopal/LingoForge/releases/download/lf-396c0205fa4843c5a2266d9b786e05d4/LingoForge-User-Setup.exe)** · [Přehled vydání](https://github.com/Ogniopal/LingoForge/releases)
 
 Pro Windows 10 a 11 (64 bitů). Ke stažení nepotřebujete účet na GitHubu.
 
