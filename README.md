@@ -31,6 +31,13 @@ Největší radost mám, když si díky mému překladu někdo užije hru, do kt
 
 Příspěvek přijde přímo mně, autorovi LingoForge. Používám osobní účet PayPal, proto na platební stránce uvidíte moje jméno a příjmení.
 
-[Podpořit LingoForge přes PayPal](https://paypal.me/LingoForge)
+Vyberte si částku. Odkaz vás přenese na stránku PayPalu, kde si můžete příspěvek před odesláním zkontrolovat.
+
+| Úroveň podpory | Přispět přes PayPal |
+| --- | ---: |
+| 🥉 Bronzový podporovatel | [50 Kč](https://www.paypal.com/donate/?hosted_button_id=D4KJ2JP94QTRW) |
+| 🥈 Stříbrný podporovatel | [100 Kč](https://www.paypal.com/donate/?hosted_button_id=KPELQ68YU8HA4) |
+| 🥇 Zlatý podporovatel | [200 Kč](https://www.paypal.com/donate/?hosted_button_id=MB2NAWQVXMS26) |
+| 💎 Diamantový podporovatel | [500 Kč](https://www.paypal.com/donate/?hosted_button_id=FWNRCSCHURHRA) |
 
 Děkuju za podporu a přeju příjemné hraní!
