@@ -4,7 +4,7 @@ LingoForge je můj osobní projekt. Rád hraju hry v češtině, a když u někt
 
 Všechny překlady tu najdete zdarma. Launcher vám pomůže najít nainstalovanou hru, vybrat odpovídající češtinu a později ji aktualizovat.
 
-**[Stáhnout launcher pro Windows](https://github.com/Ogniopal/LingoForge/releases/download/lf-aefa419f5166473d89e1d917fffb2f19/LingoForge-User-Setup.exe)** · [Přehled vydání](https://github.com/Ogniopal/LingoForge/releases)
+**[Stáhnout launcher pro Windows](https://github.com/Ogniopal/LingoForge/releases/download/lf-c32916a763d04368bdb8fd28d727e712/LingoForge-User-Setup.exe)** · [Přehled vydání](https://github.com/Ogniopal/LingoForge/releases)
 
 Pro Windows 10 a 11 (64 bitů). Ke stažení nepotřebujete účet na GitHubu.
 
