@@ -1,6 +1,8 @@
 # LingoForge Launcher
 
-Chcete si zahrát v češtině? V LingoForge najdete dostupné překlady na jednom místě. Launcher vám pomůže najít nainstalovanou hru, vybrat odpovídající češtinu a později ji aktualizovat.
+LingoForge je můj osobní projekt. Rád hraju hry v češtině, a když u některé český překlad chybí, pustím se do něj sám. A když už mám češtinu hotovou, rád se o ni podělím i s ostatními.
+
+Všechny překlady tu najdete zdarma. Launcher vám pomůže najít nainstalovanou hru, vybrat odpovídající češtinu a později ji aktualizovat.
 
 **[Stáhnout launcher pro Windows](https://github.com/Ogniopal/LingoForge/releases/download/lf-396c0205fa4843c5a2266d9b786e05d4/LingoForge-User-Setup.exe)** · [Přehled vydání](https://github.com/Ogniopal/LingoForge/releases)
 
@@ -25,10 +27,10 @@ Doufám, že vám i přes tyhle nedostatky čeština pomůže užít si hru víc
 
 ## ♥ Podpořit LingoForge
 
-Všechny češtiny jsou zdarma. Pokud vám některá z nich zpříjemnila hraní a chcete podpořit další překlady, můžete mi dobrovolně přispět na náklady spojené s jejich tvorbou a aktualizacemi.
+Největší radost mám, když si díky mému překladu někdo užije hru, do které by se jinak kvůli jazyku nepustil. Pokud vám některá čeština zpříjemnila hraní a chcete mě podpořit, budu rád za jakýkoli dobrovolný příspěvek. Pomůže mi s náklady na další překlady a jejich aktualizace.
 
-**Komu příspěvek přijde?** Přímo mně, autorovi LingoForge. Používám osobní účet PayPal, takže na platební stránce uvidíte moje jméno a příjmení. Odkaz pro podporu projektu je **paypal.me/LingoForge**.
+Příspěvek přijde přímo mně, autorovi LingoForge. Používám osobní účet PayPal, proto na platební stránce uvidíte moje jméno a příjmení.
 
 [Podpořit LingoForge přes PayPal](https://paypal.me/LingoForge)
 
-Děkuju za každou podporu!
+Děkuju za podporu a přeju příjemné hraní!
