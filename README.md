@@ -2,7 +2,7 @@
 
 České překlady her pro Windows 10 a 11 (64 bitů).
 
-[Stáhnout aktuální launcher pro Windows](https://github.com/Ogniopal/LingoForge/releases/download/lf-0d6928ca601740f4801cde0f8aff09c0/LingoForge-User-Setup.exe) · [Všechna vydání](https://github.com/Ogniopal/LingoForge/releases)
+[Stáhnout aktuální launcher pro Windows](https://github.com/Ogniopal/LingoForge/releases/download/lf-e61d238489b64e0c849bff46e4a88c39/LingoForge-User-Setup.exe) · [Všechna vydání](https://github.com/Ogniopal/LingoForge/releases)
 
 ## Jak začít
 
