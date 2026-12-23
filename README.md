@@ -1,12 +1,16 @@
-# LingoForge Launcher
+<img src="./OgniForge.png" width="104" alt="OgniForge">
 
-LingoForge je můj osobní projekt. Rád hraju hry v češtině, a když u některé český překlad chybí, pustím se do něj sám. A když už mám češtinu hotovou, rád se o ni podělím i s ostatními.
+# OgniForge Launcher
+
+OgniForge je můj osobní projekt. Rád hraju hry v češtině, a když u některé český překlad chybí, pustím se do něj sám. A když už mám češtinu hotovou, rád se o ni podělím i s ostatními.
 
 Všechny překlady tu najdete zdarma. Launcher vám pomůže najít nainstalovanou hru, vybrat odpovídající češtinu a později ji aktualizovat.
 
-**[Stáhnout launcher pro Windows](https://github.com/Ogniopal/OgniForge/releases/download/lf-0ec8930c59c44fdda5ee616c490b32bf/OgniForge-User-Setup.exe)** · [Přehled vydání](https://github.com/Ogniopal/LingoForge/releases)
+**[Stáhnout launcher pro Windows](https://github.com/Ogniopal/OgniForge/releases/download/lf-0ec8930c59c44fdda5ee616c490b32bf/OgniForge-User-Setup.exe)** · [Přehled vydání](https://github.com/Ogniopal/OgniForge/releases)
 
 Pro Windows 10 a 11 (64 bitů). Ke stažení nepotřebujete účet na GitHubu.
+
+**Přechod z LingoForge** · Pokud už máte původní aplikaci, otevřete v ní nabídku **Češtiny a aktualizace** a vyberte **OgniForge Launcher**. Knihovna zůstane zachovaná. Můžete dál importovat i starší balíčky `.lingoforge`.
 
 ## Jak začít
 
@@ -25,11 +29,11 @@ Některé hry obsahují desítky tisíc řádků. Ručně zvládnu zkontrolovat 
 
 Doufám, že vám i přes tyhle nedostatky čeština pomůže užít si hru víc. Pokud vám lépe vyhovuje originál, můžete u něj zůstat. Pro návrat k předchozím souborům po instalaci slouží **Obnovit zálohu**.
 
-## ♥ Podpořit LingoForge
+## ♥ Podpořit OgniForge
 
 Největší radost mám, když si díky mému překladu někdo užije hru, do které by se jinak kvůli jazyku nepustil. Pokud vám některá čeština zpříjemnila hraní a chcete mě podpořit, budu rád za jakýkoli dobrovolný příspěvek. Pomůže mi s náklady na další překlady a jejich aktualizace.
 
-Příspěvek přijde přímo mně, autorovi LingoForge. Používám osobní účet PayPal, proto na platební stránce uvidíte moje jméno a příjmení.
+Příspěvek přijde přímo mně, autorovi OgniForge. Používám osobní účet PayPal, proto na platební stránce uvidíte moje jméno a příjmení.
 
 Vyberte si částku. Odkaz vás přenese na stránku PayPalu, kde si můžete příspěvek před odesláním zkontrolovat.
 
