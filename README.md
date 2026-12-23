@@ -2,7 +2,7 @@
 
 České překlady her pro Windows 10 a 11 (64 bitů).
 
-[Stáhnout první vydání launcheru pro Windows](https://github.com/Ogniopal/LingoForge/releases/download/lf-70d59cb9f8964fb2a07b5b21d76edee4/LingoForge-User-Setup.exe) · [Všechna vydání](https://github.com/Ogniopal/LingoForge/releases)
+[Stáhnout aktuální launcher pro Windows](https://github.com/Ogniopal/LingoForge/releases/download/lf-0d6928ca601740f4801cde0f8aff09c0/LingoForge-User-Setup.exe) · [Všechna vydání](https://github.com/Ogniopal/LingoForge/releases)
 
 ## Jak začít
 
@@ -10,4 +10,4 @@
 2. V launcheru otevřete **Online češtiny** nebo importujte vlastní balíček s příponou `.lingoforge`.
 3. Před instalací češtiny zkontrolujte, zda odpovídá verzi vaší hry. Pokud launcher hru nenajde, vyberte její složku ručně.
 
-Při prvním vydání je katalog češtin prázdný. Nové balíčky se v něm objeví po zveřejnění. Pro stažení nepotřebujete účet na GitHubu.
+**Winter Burrow** · Steam build 27318662. Použijte aktuální launcher a původní soubory hry. V nabídce **Online češtiny** vyberte Winter Burrow, klikněte na **Stáhnout do knihovny** a pak v knihovně na **Nainstalovat češtinu**. Pro stažení nepotřebujete účet na GitHubu.
