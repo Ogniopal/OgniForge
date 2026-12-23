@@ -22,3 +22,13 @@ Překlady vznikají hlavně s pomocí umělé inteligence. Cílem je zpřístupn
 Některé hry obsahují desítky tisíc řádků. Ručně zvládnu zkontrolovat jen malou část, takže občas narazíte na nepřesný výraz, neobratnou větu nebo oslovení, které v dané scéně nesedí. Díky za pochopení a trpělivost.
 
 Doufám, že vám i přes tyhle nedostatky čeština pomůže užít si hru víc. Pokud vám lépe vyhovuje originál, můžete u něj zůstat. Pro návrat k předchozím souborům po instalaci slouží **Obnovit zálohu**.
+
+## ♥ Podpořit LingoForge
+
+Všechny češtiny jsou zdarma. Pokud vám některá z nich zpříjemnila hraní a chcete podpořit další překlady, můžete mi dobrovolně přispět na náklady spojené s jejich tvorbou a aktualizacemi.
+
+**Komu příspěvek přijde?** Přímo mně, autorovi LingoForge. Používám osobní účet PayPal, takže na platební stránce uvidíte moje jméno a příjmení. Odkaz pro podporu projektu je **paypal.me/LingoForge**.
+
+[Podpořit LingoForge přes PayPal](https://paypal.me/LingoForge)
+
+Děkuju za každou podporu!
