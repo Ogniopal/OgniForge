@@ -36,7 +36,8 @@ async function load(){
    find('#size').textContent='· '+Math.ceil(app.Size/1048576)+' MB';
  }
  const list=items.filter(i=>!i.Launcher).sort((a,b)=>a.Name.localeCompare(b.Name,'cs'));
- const input=find('input');
+ const input=find('#hry input');
+ window.dispatchEvent(new CustomEvent('catalogready',{detail:list.flatMap(i=>[i.Name,names.get(i.Name)||i.Name])}));
  function show(){
   const visible=list.filter(i=>norm((names.get(i.Name)||i.Name)+' '+i.Version).includes(norm(input.value)));
   find('#count').textContent=visible.length;

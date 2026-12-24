@@ -15,10 +15,11 @@
 <meta property="og:image" content="https://ogniopal.github.io/OgniForge/OgniForge.png">
 <link rel="icon" href="OgniForge.png">
 <link rel="stylesheet" href="style.css">
+<script defer src="poll.js"></script>
 <script defer src="catalog.js"></script>
 </head>
 <body>
-<header><a class="brand" href="./"><img src="OgniForge.png" alt="">OgniForge</a><nav><a href="#hry">Češtiny</a><a href="#navod">Jak začít</a><a href="#podpora">♡ Podpořit</a></nav></header>
+<header><a class="brand" href="./"><img src="OgniForge.png" alt="">OgniForge</a><nav><a href="#hry">Češtiny</a><a href="#anketa">Hlasování</a><a href="#navod">Jak začít</a><a href="#podpora">♡ Podpořit</a></nav></header>
 <main>
 <section class="hero">
 <div><small>OGNIFORGE LAUNCHER</small>
@@ -28,6 +29,7 @@
 <div class="meta">Zdarma · Windows 10 a 11 (64 bitů) <span id="size"></span></div></div>
 <img src="OgniForge.png" alt="">
 </section>
+<div class="library">
 <section id="hry">
 <div class="row"><h2>Češtiny do her <span id="count"></span></h2>
 <input type="search" aria-label="Hledat hru" placeholder="Hledat hru…" disabled></div>
@@ -39,6 +41,23 @@
 <a href="https://github.com/Ogniopal/OgniForge/releases">Všechny vydané češtiny na GitHubu ↗</a></div>
 </div>
 </section>
+<aside id="anketa">
+<small>HLASOVÁNÍ</small>
+<h2>Co mám přeložit příště?</h2>
+<p>Napište název hry nebo podpořte některý z návrhů. Každý účet má jeden hlas na hru.</p>
+<form id="suggest">
+<label for="proposal">Název hry</label>
+<input id="proposal" placeholder="Zadejte název hry" maxlength="90" required autocomplete="off">
+<button id="vote" disabled>Navrhnout hru ↗</button>
+</form>
+<p id="guide">Návrh potvrďte na GitHubu tlačítkem Create issue. První hlas je váš. U existující hry přidejte 👍 k prvnímu příspěvku.</p>
+<p class="notice">Hlasování je veřejné a vyžaduje bezplatný účet na GitHubu.</p>
+<div class="row"><h3>Pořadí her</h3><button id="refresh" type="button">↻ Obnovit</button></div>
+<div role="status" id="pollstatus">Načítám návrhy…</div>
+<div id="ranking"></div>
+<a class="all" href="https://github.com/Ogniopal/OgniForge/issues" target="_blank" rel="noopener">Návrhy na GitHubu ↗</a>
+</aside>
+</div>
 <section id="navod"><h2>Jak začít</h2>
 <ol><li><b>Stáhněte launcher</b>Spusťte instalátor a otevřete nabídku „Češtiny a aktualizace“.</li>
 <li><b>Vyberte hru</b>Porovnejte verzi hry s verzí v katalogu. Zvolte „Stáhnout do knihovny“.</li>
