@@ -2,15 +2,10 @@ const find = s => document.querySelector(s);
 const from64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 const root = 'https://github.com/Ogniopal/OgniForge/releases/';
 const key = 'MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEROfC18QcpcBl7Gh/uklnnqJlpGwebKlFY7Yp/XVAq6lOBpxIoHiiLQCLc8VH6aJkNb/nl48HDAmLxsJTCNq/Rw==';
-const games = new Map([
- ['Winter Burrow',3008740],['Discounty',2274620],['Best Served Cold',3218530],
- ['Cinnabunny',2794830],['Hello Kitty Island Adventure',2495100],['Tales of Seikyu',2340520],
- ['Shiba Sweet',3015360],['Starsand Island',2966320],['Out and About',1671570],['Moonlight Peaks',2209900]
-]);
+const names = new Map([['Winter burrow','Winter Burrow'],['Best served cold','Best Served Cold'],['Cinna bunny','Cinnabunny'],['Hello Kitty Island Adventur','Hello Kitty Island Adventure'],['Shiba sweet','Shiba Sweet'],['OutAndAbout','Out and About']]);
 const norm = s => s.normalize('NFD').toLowerCase().replace(/[\s\u0300-\u036f]/g,'');
 function card(item) {
- const [name,id] = [...games].find(([name])=>norm(name)===norm(item.Name) ||
-   (name==='Hello Kitty Island Adventure' && item.Name==='Hello Kitty Island Adventur')) || [item.Name,item.SteamAppId];
+ const name=names.get(item.Name)||item.Name, id=item.SteamAppId;
  const box=document.createElement('article'), link=document.createElement('a');
  link.href=root+'tag/'+encodeURIComponent(item.Tag);
  const img=document.createElement('img');
@@ -43,7 +38,7 @@ async function load(){
  const list=items.filter(i=>!i.Launcher).sort((a,b)=>a.Name.localeCompare(b.Name,'cs'));
  const input=find('input');
  function show(){
-  const visible=list.filter(i=>norm(i.Name+' '+i.Version).includes(norm(input.value)));
+  const visible=list.filter(i=>norm((names.get(i.Name)||i.Name)+' '+i.Version).includes(norm(input.value)));
   find('#count').textContent=visible.length;
   find('#status').textContent=!list.length?'Zatím tu nejsou žádné češtiny.':visible.length?'Češtiny nainstalujete v launcheru. Kliknutím na hru otevřete podrobnosti na GitHubu.':'Nic jsme nenašli. Zkuste kratší název.';
   find('#games').replaceChildren(...visible.map(card));
