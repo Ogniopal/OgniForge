@@ -8,7 +8,7 @@ OgniForge je můj osobní projekt. Rád hraju hry v češtině, a když u někte
 
 Češtiny jsou zdarma. Do katalogu je budu přidávat postupně. Launcher vám pomůže najít nainstalovanou hru, vybrat odpovídající češtinu a později ji aktualizovat.
 
-**[Stáhnout launcher pro Windows](https://github.com/Ogniopal/OgniForge/releases/download/ogniforge-20261224-194144/OgniForge-User-Setup.exe)** · [Přehled vydání](https://github.com/Ogniopal/OgniForge/releases)
+**[Stáhnout launcher pro Windows](https://github.com/Ogniopal/OgniForge/releases/download/ogniforge-20261225-005624/OgniForge-User-Setup.exe)** · [Přehled vydání](https://github.com/Ogniopal/OgniForge/releases)
 
 Pro Windows 10 a 11 (64 bitů). Ke stažení nepotřebujete účet na GitHubu.
 
