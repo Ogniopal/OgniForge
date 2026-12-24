@@ -12,6 +12,3 @@ section{margin-bottom:46px}h2{font-size:32px;margin:12px 0 20px}#count{font-size
 article,li,#podpora{border:1px solid #292c40;border-radius:16px;background:#161824;overflow:hidden}article a{display:block;padding-bottom:18px}article:hover{border-color:#a58fff}article img{width:100%;aspect-ratio:460/215;display:block;object-fit:cover}article img.logo{object-fit:contain;background:#10121c;padding:22px}article h3,article div{margin:18px 18px 0}article div{font-size:14px;margin-top:6px}article span{float:right;color:#a89bff}
 li{padding:24px;counter-increment:k}li:before{content:"0" counter(k);color:#ab96ff;font-weight:800}b{display:block;margin:10px 0;color:white}#podpora{padding:clamp(20px,4vw,48px)}.gifts{justify-content:start;gap:10px}.gifts a{background:#353052}
 @media(max-width:720px){.hero img{display:none}.hero div:first-child{max-width:100%}.hero{padding:38px 0 0}.row{gap:0}input{width:100%}nav{font-size:14px}h2{font-size:27px}}
-.install-note{max-width:540px;margin-top:20px;padding:12px 16px;border-left:3px solid #ac99ff;background:#171724;border-radius:0 10px 10px 0;color:#c7c9dd;font-size:14px;line-height:1.55}
-.install-note strong{display:block;color:#f7f6ff;margin-bottom:5px}
-.install-note a{color:#bfb1ff;text-decoration:underline;text-underline-offset:3px}
