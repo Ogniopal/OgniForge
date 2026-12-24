@@ -23,6 +23,17 @@ Pro Windows 10 a 11 (64 bitů). Ke stažení nepotřebujete účet na GitHubu.
 
 Po aktualizaci hry ve Steamu můžete přes **Ověřit verze** zkontrolovat, jestli máte odpovídající překlad. Nové češtiny i aktualizace samotného launcheru najdete pod **Češtiny a aktualizace**.
 
+### Hra ve Steamu je po instalaci pořád anglicky?
+
+Nejdřív v launcheru ověřte, že čeština odpovídá verzi hry. U některých her na Unreal Enginu můžete potom zkusit parametr `-fileopenlog`.
+
+1. Zavřete hru a v knihovně Steamu na ni klikněte pravým tlačítkem.
+2. Otevřete **Vlastnosti → Obecné → Možnosti spuštění**.
+3. Do pole vložte `-fileopenlog`. Pokud už v něm něco je, přidejte parametr na konec za mezeru.
+4. Spusťte hru znovu. Pokud se čeština nenačte nebo se spouštění zpomalí, odeberte z pole jen `-fileopenlog`.
+
+Jestli už hra funguje česky, nic měnit nemusíte.
+
 ## Pár slov o překladech
 
 Překlady vznikají hlavně s pomocí umělé inteligence. Cílem je zpřístupnit příběhy, dialogy i herní návody lidem, kterým se lépe hraje v češtině.
