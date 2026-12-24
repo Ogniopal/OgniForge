@@ -4,12 +4,16 @@ const root = 'https://github.com/Ogniopal/OgniForge/releases/';
 const key = 'MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEROfC18QcpcBl7Gh/uklnnqJlpGwebKlFY7Yp/XVAq6lOBpxIoHiiLQCLc8VH6aJkNb/nl48HDAmLxsJTCNq/Rw==';
 const names = new Map([['Winter burrow','Winter Burrow'],['Best served cold','Best Served Cold'],['Cinna bunny','Cinnabunny'],['Hello Kitty Island Adventur','Hello Kitty Island Adventure'],['Shiba sweet','Shiba Sweet'],['OutAndAbout','Out and About']]);
 const norm = s => s.normalize('NFD').toLowerCase().replace(/[\s\u0300-\u036f]/g,'');
+function gameName(item){
+ const name=item.Name.trim().replace(/\s*[-–—]\s*čeština$/iu,'').trim();
+ return names.get(name)||name;
+}
 function anchor(item){
- const slug=(names.get(item.Name)||item.Name).normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+ const slug=gameName(item).normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
  return 'cestina-'+(slug?slug+'-':'')+(item.SteamAppId||item.Id);
 }
 function card(item) {
- const name=names.get(item.Name)||item.Name, id=item.SteamAppId;
+ const name=gameName(item), id=item.SteamAppId;
  const box=document.createElement('article'), link=document.createElement('a');
  box.id=anchor(item);
  link.href=root+'tag/'+encodeURIComponent(item.Tag);
@@ -19,7 +23,7 @@ function card(item) {
  if(/^\d+$/.test(id)){img.onerror=logo;img.src='https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/'+id+'/header.jpg'}
  else logo();
  const title=document.createElement('h3'), info=document.createElement('div'), action=document.createElement('span');
- title.textContent=name+' – čeština';
+ title.textContent=name+' - čeština';
  info.textContent=(id?'Steam · ':'PC · ')+'Verze '+item.Version;
  action.textContent='Vydání ↗';
  info.append(action);
@@ -46,9 +50,9 @@ async function load(){
  }
  const list=items.filter(i=>!i.Launcher).sort((a,b)=>a.Name.localeCompare(b.Name,'cs'));
  const input=find('#hry input');
- window.dispatchEvent(new CustomEvent('catalogready',{detail:list.flatMap(i=>[i.Name,names.get(i.Name)||i.Name])}));
+ window.dispatchEvent(new CustomEvent('catalogready',{detail:list.flatMap(i=>[i.Name,gameName(i)])}));
  function show(){
-  const visible=list.filter(i=>norm((names.get(i.Name)||i.Name)+' čeština '+i.Version).includes(norm(input.value)));
+  const visible=list.filter(i=>norm(gameName(i)+' čeština '+i.Version).includes(norm(input.value)));
   find('#count').textContent=visible.length;
   find('#status').textContent=!list.length?'Zatím tu nejsou žádné češtiny.':visible.length?'Neoficiální české překlady pro Windows stáhnete v OgniForge Launcheru v nabídce „Češtiny a aktualizace“. Kliknutím na obrázek otevřete vydání na GitHubu.':'Nic jsme nenašli. Zkuste kratší název.';
   find('#games').replaceChildren(...visible.map(card));
