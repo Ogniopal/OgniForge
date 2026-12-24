@@ -2,6 +2,8 @@
 
 # OgniForge Launcher
 
+[Web OgniForge a aktuální katalog češtin](https://ogniopal.github.io/OgniForge/)
+
 OgniForge je můj osobní projekt. Rád hraju hry v češtině, a když u některé český překlad chybí, pustím se do něj sám. A když už mám češtinu hotovou, rád se o ni podělím i s ostatními.
 
 Češtiny jsou zdarma. Do katalogu je budu přidávat postupně. Launcher vám pomůže najít nainstalovanou hru, vybrat odpovídající češtinu a později ji aktualizovat.
