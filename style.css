@@ -24,3 +24,7 @@ li{padding:24px;counter-increment:k}li:before{content:"0" counter(k);color:#ab96
 #ranking a{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#26273b;margin:8px 0;overflow-wrap:anywhere}
 #ranking span{flex:none;color:#b3eeff}#ranking .match{outline:2px solid #b39aff}.all{display:inline-block;margin-top:12px;text-decoration:underline}
 @media(max-width:980px){.library{display:block}#anketa{position:static;max-height:none}#ranking{max-height:340px;overflow:auto;padding:3px}nav{gap:12px;flex-wrap:wrap}}
+article:target{outline:3px solid #ac99ff;outline-offset:3px}
+article .permalink{padding:9px 18px;font-size:13px;border-top:1px solid #292c40;color:#c4b8ff}
+article .permalink:hover{text-decoration:underline}
+#games li:before{content:none}
