@@ -20,7 +20,13 @@ function card(item) {
  const img=document.createElement('img');
  img.alt=''; img.loading='lazy';
  function logo(){img.onerror=null;img.className='logo';img.src='OgniForge.png'}
- if(/^\d+$/.test(id)){img.onerror=logo;img.src='https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/'+id+'/header.jpg'}
+ if(/^\d+$/.test(id)){
+   const base='https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/'+id+'/';
+   const urls=[base+'header.jpg','https://cdn.cloudflare.steamstatic.com/steam/apps/'+id+'/library_hero.jpg'];
+   if(/^[a-f0-9]{40}$/i.test(item.HeaderFolder))urls.unshift(base+item.HeaderFolder+'/header.jpg');
+   img.onerror=()=>{if(urls.length)img.src=urls.shift();else logo()};
+   img.src=urls.shift();
+ }
  else logo();
  const title=document.createElement('h3'), info=document.createElement('div'), action=document.createElement('span');
  title.textContent=name+' - čeština';
